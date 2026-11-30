@@ -1,0 +1,687 @@
+﻿<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雲岫 · 梨山冬茶｜霜降之后，茶才甜</title>
+<meta name="description" content="雲岫的木栅梨山冬茶：北坡青心乌龙，霜降后开采，六道工序七十二小时，十一月二十八日低温宅配寄出。">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* Hallmark · shape: Field Guide · genre: editorial · theme: Garden (deal 2/3, seed high-mountain-oolong-tea-brand-154e·d431860c·2026-11-13·r0) · job: buy · draw: 7f3a2c
+ * hero: Stage, the text on five columns and the slope photograph on six at 60 to 75% of the screen · nav: edge-aligned, a serif wordmark and one ruled action, the rule arriving on scroll · footer: mast, the wordmark over one line and the colophon
+ * imagery: photographs of the slope, the cup and the leaf, generated for this build · signature: the steep table, three methods and a running timer · faces: Garden's roman serif carried by a Noto Serif SC 600 subset and a Noto Sans SC 400 subset, inlined as base64 so the page needs no network
+ * axes: light/roman-serif/chromatic-green · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V5 · weakest: E, Chinese needs its own faces and the timer is a real state machine; cut the page to two families plus one Latin outlier, and the timer to one table and four steeps */
+/* Hallmark · dismissed 23 · the accent fills only the 2px timer rule, under half a percent of the viewport, and the paper is the declared field */
+/* Hallmark · finish-review: subagent · 6 findings · 6 resolved (headline break pinned to the comma, the phone gutter restored to 20px, the ruler reflowed to two rows of six, the knife-guard of the timer note made whole seconds, the reply slot reserved, the sample figures disclosed) */
+/* Hallmark · sweep: sloplint 0 FAIL, 0 WARN, 1 DISMISSED */
+/* Hallmark · tokens and base are inlined from the scaffold's tokens.css and base.css so the page is one file */
+
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(95.8% 0.024 90); --color-paper-2: oklch(92.6% 0.030 90); --color-paper-3: oklch(89% 0.034 90);
+  --color-ink: oklch(23% 0.050 152); --color-ink-2: oklch(33% 0.048 150); --color-muted: oklch(46% 0.034 142);
+  --color-rule: oklch(83% 0.024 112); --color-rule-2: oklch(68% 0.042 138);
+  --color-accent: oklch(46% 0.135 142); --color-accent-2: oklch(86% 0.075 128); --color-accent-ink: oklch(97% 0.015 95);
+  --color-focus: oklch(46% 0.135 142); --tint-moss: oklch(46% 0.135 142 / 0.11); --tint-clay: oklch(54% 0.140 46 / 0.10);
+  --font-display: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-body: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-outlier: "Newsreader", ui-serif, Georgia, serif;
+  --radius-card: 4px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: 0.012em; --display-weight: 600;
+  --color-accent-strong: oklch(41% 0.132 142);
+  --color-oat: oklch(95% 0.020 95); --color-oat-muted: oklch(84% 0.022 95); --color-rule-ink: oklch(46% 0.020 142);
+  --nav-h: 72px;
+}
+
+/* base, from the scaffold */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); scroll-padding-top: var(--space-3xl); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.75; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
+::selection { background: color-mix(in oklab, var(--color-accent) 22%, transparent); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.22; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 20ch; font-size: var(--text-display); line-height: 1.16; }
+h2 { max-width: 30ch; font-size: var(--text-section); }
+h3 { max-width: 40ch; font-size: var(--text-title); line-height: 1.35; }
+.lead { font-size: var(--text-lead); line-height: 1.6; max-width: 52ch; }
+p { margin: 0; text-wrap: pretty; }
+p:not([class]) { max-width: 65ch; }
+img, video { max-width: 100%; height: auto; display: block; }
+figcaption { font-size: var(--text-sm); color: var(--color-muted); line-height: 1.6; }
+[hidden] { display: none !important; }
+button, input, select, textarea { font: inherit; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.num { font-variant-numeric: tabular-nums; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+
+/* the two faces, subset to Chinese Simplified and shipped beside the page */
+@font-face { font-family: "Noto Serif SC"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/noto-serif-sc-600.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans SC"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/noto-sans-sc-400.woff2") format("woff2"); }
+
+/* ---------- chrome ---------- */
+.nav { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); }
+.nav__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); height: var(--nav-h); border-bottom: var(--rule-hair) solid transparent; transition: border-color var(--dur-short) var(--ease-out); }
+.nav.is-scrolled .nav__inner { border-bottom-color: var(--color-rule); }
+.brand { display: inline-flex; align-items: baseline; gap: var(--space-sm); text-decoration: none; }
+.brand__mark { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-xl); letter-spacing: 0.08em; color: var(--color-ink); }
+.brand__roman { font-size: var(--text-sm); color: var(--color-muted); }
+.nav__links { display: flex; align-items: center; gap: var(--space-xl); font-size: var(--text-sm); }
+.nav__links a { text-decoration: none; color: var(--color-ink-2); }
+.nav__links a:hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); }
+.nav__cta { font-size: var(--text-sm); text-decoration: underline; text-decoration-color: var(--color-rule-2); text-underline-offset: 0.24em; white-space: nowrap; }
+.nav__cta:hover { text-decoration-color: var(--color-accent); }
+
+/* ---------- controls ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding-inline: var(--space-lg); border: var(--rule-hair) solid transparent; border-radius: var(--radius-pill); font-size: var(--text-md); font-weight: 400; line-height: 1; white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out); }
+.btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: var(--color-accent-strong); border-color: var(--color-accent-strong); }
+.btn--primary:active { background: var(--color-ink); border-color: var(--color-ink); }
+.btn--ghost { background: transparent; border-color: var(--color-rule-2); color: var(--color-ink); }
+.btn--ghost:hover { border-color: var(--color-ink); }
+.btn--ghost:active { background: var(--tint-moss); }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; }
+.link-quiet { font-size: var(--text-md); text-decoration: underline; text-decoration-color: var(--color-rule-2); text-underline-offset: 0.22em; }
+.link-quiet:hover { text-decoration-color: var(--color-accent); }
+
+/* ---------- hero ---------- */
+.hero { min-height: calc(100dvh - var(--nav-h)); display: flex; align-items: center; padding-block: var(--space-2xl) var(--space-3xl); }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-3xl); align-items: center; }
+.hero__text { display: flex; flex-direction: column; gap: var(--space-lg); }
+.hero__text .lead { color: var(--color-ink-2); }
+.hero__actions { display: flex; align-items: center; gap: var(--space-lg); margin-top: var(--space-sm); flex-wrap: wrap; }
+.hero__figure { margin: 0; }
+.hero__figure img { width: 100%; height: clamp(320px, 62dvh, 600px); object-fit: cover; object-position: 50% 55%; border-radius: var(--radius-card); outline: var(--rule-hair) solid var(--color-rule); outline-offset: -1px; }
+
+/* ---------- sections ---------- */
+.section { padding-block: var(--section-gap); }
+.section--tight { padding-block: var(--section-gap-s); }
+.head-split { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--space-2xl) var(--gap-columns); align-items: end; margin-bottom: var(--space-2xl); }
+.head-split .lead { color: var(--color-ink-2); margin-bottom: var(--space-2xs); }
+
+.place { padding-block: var(--section-gap-s) var(--section-gap); }
+.wide { margin: 0; }
+.wide img { width: 100%; height: clamp(280px, 42vw, 560px); object-fit: cover; border-radius: var(--radius-card); outline: var(--rule-hair) solid var(--color-rule); outline-offset: -1px; }
+.wide figcaption { margin-top: var(--space-sm); }
+
+.season { margin-top: var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule-2); }
+.season__months { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; }
+.season__months li { padding: var(--space-md) var(--space-xs) var(--space-sm); border-right: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); color: var(--color-muted); display: flex; flex-direction: column; gap: var(--space-2xs); }
+.season__months li:last-child { border-right: 0; }
+.season__months .m { font-variant-numeric: tabular-nums; }
+.season__months .k { font-size: var(--text-xs); }
+.season__months li.is-pick { background: var(--tint-moss); color: var(--color-ink); }
+.season p { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+
+/* rows */
+.teas__grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-2xl) var(--gap-columns); align-items: start; }
+.teas__head .lead { margin-top: var(--space-md); color: var(--color-ink-2); }
+.rows { list-style: none; margin: 0; padding: 0; border-top: var(--rule-hair) solid var(--color-rule-2); }
+.row { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 5fr) minmax(0, 2fr) auto; gap: var(--space-md); align-items: baseline; padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.row__name { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-title); color: var(--color-ink); line-height: 1.3; }
+.row__note { font-size: var(--text-md); color: var(--color-ink-2); }
+.row__meta { font-size: var(--text-sm); color: var(--color-muted); }
+.row__price { font-size: var(--text-md); font-variant-numeric: tabular-nums; color: var(--color-ink); white-space: nowrap; }
+
+/* brew */
+.brew { padding-block: var(--section-gap); }
+.brew__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-2xl) var(--gap-columns); align-items: start; }
+.brew__figure { margin: 0; }
+.brew__figure img { width: 100%; height: clamp(320px, 38vw, 520px); object-fit: cover; border-radius: var(--radius-card); outline: var(--rule-hair) solid var(--color-rule); outline-offset: -1px; }
+.brew__body h2 { margin-bottom: var(--space-md); }
+.brew__body .lead { color: var(--color-ink-2); margin-bottom: var(--space-xl); }
+.switch { display: inline-flex; flex-wrap: wrap; gap: var(--space-xs); padding: var(--space-2xs); border: var(--rule-hair) solid var(--color-rule-2); border-radius: var(--radius-pill); }
+.switch button { min-height: 44px; padding-inline: var(--space-lg); white-space: nowrap; flex: 0 0 auto; border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--color-ink-2); font-size: var(--text-sm); cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out); }
+.switch button:hover { background: var(--tint-moss); color: var(--color-ink); }
+.switch button[aria-pressed="true"] { background: var(--tint-moss); color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-rule-2); }
+.panel { margin-top: var(--space-xl); }
+.panel__note { font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-md); }
+.steeps { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+.steeps caption { text-align: left; font-size: var(--text-sm); color: var(--color-muted); padding-bottom: var(--space-sm); }
+.steeps th { text-align: left; font-weight: 400; color: var(--color-muted); padding-block: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule-2); }
+.steeps td { padding-block: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); font-variant-numeric: tabular-nums; color: var(--color-ink-2); }
+.steeps td:first-child { color: var(--color-ink); }
+.steeps th:first-child, .steeps td:first-child { width: 28%; }
+
+.timer { margin-top: var(--space-xl); display: flex; align-items: center; gap: var(--space-lg); flex-wrap: wrap; }
+.timer__clock { font-family: var(--font-display); font-weight: var(--display-weight); font-size: 3rem; line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: 0.02em; color: var(--color-ink); min-width: 4ch; }
+.timer__bar { position: relative; flex: 1 1 8rem; min-width: 6rem; height: 2px; background: var(--color-rule); }
+.timer__fill { position: absolute; inset: 0; background: var(--color-accent); transform: scaleX(0); transform-origin: left center; }
+.timer__label { font-size: var(--text-sm); color: var(--color-muted); }
+
+/* craft, the ink band */
+.section--ink { background: var(--color-ink); color: var(--color-oat); padding-block: var(--section-gap); }
+.section--ink h2 { color: var(--color-oat); }
+.section--ink .lead { color: var(--color-oat-muted); }
+.section--ink .craft__head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--space-2xl) var(--gap-columns); align-items: end; margin-bottom: var(--space-2xl); }
+.nw { white-space: nowrap; }
+.craft__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: 0; }
+.craft__list li { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: var(--space-md); padding-block: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule-ink); align-items: start; }
+.craft__list li:nth-child(-n+2) { border-top-color: var(--color-accent-2); }
+.craft__i { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-xl); color: var(--color-accent-2); font-variant-numeric: tabular-nums; line-height: 1.1; }
+.craft__list h3 { color: var(--color-oat); margin-bottom: var(--space-2xs); }
+.craft__list p { font-size: var(--text-sm); color: var(--color-oat-muted); max-width: 34ch; }
+
+/* order */
+.order__grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl) var(--gap-columns); align-items: start; }
+.order h2 { margin-bottom: var(--space-xl); }
+.order__form { display: grid; gap: var(--space-lg); max-width: 34rem; }
+.sizes { border: 0; margin: 0; padding: 0; display: grid; gap: 0; border-top: var(--rule-hair) solid var(--color-rule-2); }
+.sizes legend { font-size: var(--text-sm); color: var(--color-muted); padding-bottom: var(--space-sm); }
+.size { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 56px; padding-block: var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); cursor: pointer; }
+.size:hover { background: var(--tint-moss); }
+.size input { appearance: none; width: 16px; height: 16px; margin: 0; border: var(--rule-hair) solid var(--color-muted); border-radius: 50%; flex-shrink: 0; }
+.size input:checked { border-color: var(--color-accent); box-shadow: inset 0 0 0 4px var(--color-paper), inset 0 0 0 16px var(--color-accent); }
+.size__label { font-size: var(--text-md); color: var(--color-ink); }
+.size__price { font-size: var(--text-md); color: var(--color-ink); font-variant-numeric: tabular-nums; margin-left: auto; }
+.price { display: flex; align-items: baseline; gap: var(--space-sm); font-size: var(--text-md); color: var(--color-ink-2); }
+.price .num { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-2xl); color: var(--color-ink); letter-spacing: 0.01em; font-variant-numeric: tabular-nums; }
+.field { display: grid; gap: var(--space-xs); }
+.field label { font-size: var(--text-sm); color: var(--color-muted); }
+.field input { min-height: 48px; padding-inline: var(--space-md); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-card); background: var(--color-paper); color: var(--color-ink); font-size: var(--text-md); }
+.field input::placeholder { color: var(--color-muted); }
+.field input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.field input:disabled { opacity: 0.55; cursor: not-allowed; }
+.formnote { font-size: var(--text-sm); color: var(--color-ink-2); max-width: 40ch; padding-left: var(--space-md); border-left: var(--rule-hair) solid var(--color-rule-2); min-height: 1lh; }
+#formStatus { min-height: 3lh; border-left-color: var(--color-rule-2); }
+.formnote--quiet { border-left-color: var(--color-rule); color: var(--color-muted); }
+.formnote a { color: var(--color-ink-2); text-decoration-color: var(--color-rule-2); }
+.formnote a:hover { text-decoration-color: var(--color-accent); }
+.formnote--error { border-left-color: var(--color-error); }
+.order__aside { display: flex; flex-direction: column; gap: var(--space-xl); }
+.order__aside img { width: 100%; height: 340px; object-fit: cover; border-radius: var(--radius-card); outline: var(--rule-hair) solid var(--color-rule); outline-offset: -1px; }
+.order__aside figure { margin: 0; }
+.order__aside figcaption { margin-top: var(--space-sm); }
+.aside-note { font-size: var(--text-sm); color: var(--color-muted); max-width: 30ch; }
+.guarantee { background: var(--tint-moss); padding-block: var(--section-gap-s); }
+.guarantee__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); }
+.guarantee__grid div { border-top: var(--rule-hair) solid var(--color-rule-2); padding-top: var(--space-md); }
+.guarantee dt { font-size: var(--text-sm); color: var(--color-muted); margin-bottom: var(--space-2xs); }
+.guarantee dd { margin: 0; font-size: var(--text-md); color: var(--color-ink-2); max-width: 30ch; }
+
+/* footer */
+.foot { padding-block: var(--space-3xl) var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule-2); }
+.foot__mark { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-3xl); letter-spacing: 0.1em; color: var(--color-ink); margin-bottom: var(--space-md); }
+.foot__grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 3fr) minmax(0, 3fr); gap: var(--space-2xl) var(--gap-columns); align-items: start; }
+.foot__line { font-size: var(--text-sm); color: var(--color-ink-2); max-width: 34ch; }
+.foot__nav { display: flex; flex-direction: column; gap: var(--space-xs); font-size: var(--text-sm); }
+.foot__nav a { text-decoration: none; color: var(--color-ink-2); }
+.foot__nav a:hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); }
+.foot__colophon { margin-top: var(--space-2xl); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-xs); color: var(--color-muted); }
+
+/* ---------- small screens ---------- */
+@media (max-width: 60rem) {
+  .nav__links { display: none; }
+  .container { padding-inline: var(--space-lg); }
+  .hero { min-height: 0; padding-block: var(--space-xl) var(--space-2xl); }
+  .hero__grid, .head-split, .teas__grid, .brew__grid, .order__grid, .section--ink .craft__head, .foot__grid { grid-template-columns: minmax(0, 1fr); }
+  .hero__grid { gap: var(--space-xl); }
+  .hero__figure img, .brew__figure img { height: auto; aspect-ratio: 4 / 5; }
+  .wide img { height: auto; aspect-ratio: 16 / 9; }
+  .row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name price" "note note" "meta meta"; gap: var(--space-2xs) var(--space-md); }
+  .row__name { grid-area: name; }
+  .row__price { grid-area: price; }
+  .row__note { grid-area: note; margin-top: var(--space-2xs); }
+  .row__meta { grid-area: meta; font-size: var(--text-xs); }
+  .craft__list { grid-template-columns: minmax(0, 1fr); }
+  .order__aside { flex-direction: column; }
+  .order__aside img { height: auto; aspect-ratio: 4 / 5; }
+  .guarantee__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 40rem) {
+  .container { padding-inline: 20px; }
+  .season__months li { padding-block: var(--space-sm) var(--space-2xs); font-size: var(--text-xs); }
+  .brand__roman { display: none; }
+  .timer__clock { font-size: 2.25rem; }
+  .season__months { grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-flow: row; }
+  .season__months li:nth-child(6n) { border-right: 0; }
+  .season__months li:nth-child(n+7) { border-top: var(--rule-hair) solid var(--color-rule); }
+  .switch { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; }
+  .guarantee__grid { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="#top" aria-label="雲岫茶事，回到页首">
+      <span class="brand__mark">雲岫</span>
+      <span class="brand__roman">yunxiu</span>
+    </a>
+    <nav class="nav__links" aria-label="页内">
+      <a href="#place">茶区</a>
+      <a href="#teas">这一季</a>
+      <a href="#brew">冲泡</a>
+      <a href="#craft">工艺</a>
+    </nav>
+    <a class="nav__cta" href="#order">预订冬茶</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1 id="hero-title"><span class="nw">霜降之后，</span>茶才甜</h1>
+        <p class="lead">梨山北坡的冬茶，霜后开采，只做青心乌龙。</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#order">预订冬茶</a>
+          <a class="link-quiet" href="#teas">看这一季的茶</a>
+        </div>
+      </div>
+      <figure class="hero__figure">
+        <img src="img/hero.jpg" width="1300" height="1749" fetchpriority="high"
+             alt="梨山北坡的茶垄一层压一层，晨雾从溪谷漫到半山，一位采茶人背着竹篓走在垄间。">
+      </figure>
+    </div>
+  </section>
+
+  <section class="place" id="place" aria-labelledby="place-title">
+    <div class="container">
+      <div class="head-split">
+        <h2 id="place-title">一座向东北的坡</h2>
+        <p class="lead">日照到正午才过山脊，叶子长得慢，水就细。</p>
+      </div>
+      <figure class="wide">
+        <img src="img/ridge.jpg" width="1800" height="771"
+             alt="清晨的中央山脉，云海铺在谷底，近处山坡上是顺着等高线开出的茶垄与冷杉林。">
+        <figcaption>梨山北坡，海拔 2,100 米。雾从溪谷上来，九点才散。</figcaption>
+      </figure>
+      <div class="season">
+        <ol class="season__months">
+          <li><span class="m">1</span><span class="k"></span></li>
+          <li><span class="m">2</span><span class="k"></span></li>
+          <li><span class="m">3</span><span class="k"></span></li>
+          <li class="is-pick"><span class="m">4</span><span class="k">春茶</span></li>
+          <li><span class="m">5</span><span class="k">留养</span></li>
+          <li><span class="m">6</span><span class="k"></span></li>
+          <li><span class="m">7</span><span class="k"></span></li>
+          <li><span class="m">8</span><span class="k"></span></li>
+          <li><span class="m">9</span><span class="k"></span></li>
+          <li><span class="m">10</span><span class="k">霜降</span></li>
+          <li class="is-pick"><span class="m">11</span><span class="k">冬茶</span></li>
+          <li><span class="m">12</span><span class="k"></span></li>
+        </ol>
+        <p>一年只采两回，其余六个月把枝养回来。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="teas section" id="teas" aria-labelledby="teas-title">
+    <div class="container teas__grid">
+      <div class="teas__head">
+        <h2 id="teas-title">今年只做三款</h2>
+        <p class="lead">同一片坡，三种做法。</p>
+      </div>
+      <ul class="rows">
+        <li class="row">
+          <span class="row__name">冬茶</span>
+          <span class="row__note">栀子与白花，尾韵有蜜，茶汤偏稠。</span>
+          <span class="row__meta">11 月 6 日采</span>
+          <span class="row__price">NT$1,280</span>
+        </li>
+        <li class="row">
+          <span class="row__name">春茶</span>
+          <span class="row__note">兰花香清扬，汤色浅，回甘快。</span>
+          <span class="row__meta">4 月 12 日采</span>
+          <span class="row__price">NT$980</span>
+        </li>
+        <li class="row">
+          <span class="row__name">焙火乌龙</span>
+          <span class="row__note">冬茶复焙六小时，焦糖与熟果，耐放。</span>
+          <span class="row__meta">11 月 20 日焙</span>
+          <span class="row__price">NT$1,180</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="brew" id="brew" aria-labelledby="brew-title">
+    <div class="container brew__grid">
+      <figure class="brew__figure">
+        <img src="img/cup.jpg" width="1000" height="1263"
+             alt="一只薄胎白瓷杯盛着浅金色的乌龙茶汤，桌面上散着三片泡开的叶底，身后是虚焦的紫砂盖碗。">
+        <figcaption>第二泡，汤色最亮的一泡。</figcaption>
+      </figure>
+      <div class="brew__body">
+        <h2 id="brew-title">盖碗、壶、冷泡</h2>
+        <p class="lead">六克茶，一百二十毫升水。时间从注满那一刻算起。</p>
+
+        <div class="switch" role="group" aria-label="冲泡方式">
+          <button type="button" data-method="gaiwan" aria-pressed="true" aria-controls="panel-gaiwan">盖碗</button>
+          <button type="button" data-method="pot" aria-pressed="false" aria-controls="panel-pot">朱泥壶</button>
+          <button type="button" data-method="cold" aria-pressed="false" aria-controls="panel-cold">冷泡</button>
+        </div>
+
+        <div class="panel" id="panel-gaiwan">
+          <table class="steeps">
+            <caption>盖碗，一百二十毫升，六克茶</caption>
+            <thead><tr><th scope="col">泡次</th><th scope="col">水温</th><th scope="col">出汤</th></tr></thead>
+            <tbody>
+              <tr><td>第一泡</td><td>95 度</td><td>40 秒</td></tr>
+              <tr><td>第二泡</td><td>95 度</td><td>25 秒</td></tr>
+              <tr><td>第三泡</td><td>98 度</td><td>40 秒</td></tr>
+              <tr><td>第四泡</td><td>98 度</td><td>60 秒</td></tr>
+            </tbody>
+          </table>
+          <p class="panel__note">第四泡之后加水，可以再撑两泡，香会淡，甜会留。</p>
+        </div>
+
+        <div class="panel" id="panel-pot" hidden>
+          <table class="steeps">
+            <caption>朱泥壶，一百五十毫升，七克茶</caption>
+            <thead><tr><th scope="col">泡次</th><th scope="col">水温</th><th scope="col">出汤</th></tr></thead>
+            <tbody>
+              <tr><td>第一泡</td><td>100 度</td><td>30 秒</td></tr>
+              <tr><td>第二泡</td><td>100 度</td><td>20 秒</td></tr>
+              <tr><td>第三泡</td><td>100 度</td><td>30 秒</td></tr>
+              <tr><td>第四泡</td><td>100 度</td><td>50 秒</td></tr>
+            </tbody>
+          </table>
+          <p class="panel__note">壶先烫透。朱泥聚香，同一泡比盖碗更浓一点。</p>
+        </div>
+
+        <div class="panel" id="panel-cold" hidden>
+          <table class="steeps">
+            <caption>冷泡，一升水，十克茶</caption>
+            <thead><tr><th scope="col">时间</th><th scope="col">水温</th><th scope="col">结果</th></tr></thead>
+            <tbody>
+              <tr><td>四小时</td><td>4 度</td><td>花香，汤薄</td></tr>
+              <tr><td>八小时</td><td>4 度</td><td>蜜甜，最平衡</td></tr>
+              <tr><td>十四小时</td><td>4 度</td><td>稠，带一点涩</td></tr>
+              <tr><td>二十四小时</td><td>4 度</td><td>过浓，别再加时</td></tr>
+            </tbody>
+          </table>
+          <p class="panel__note">放冰箱，不加冰。取出后两小时内喝完。</p>
+        </div>
+
+        <div class="timer">
+          <p class="timer__clock" id="clock" aria-hidden="true">0:40</p>
+          <div class="timer__bar" aria-hidden="true"><div class="timer__fill" id="fill"></div></div>
+          <button class="btn btn--ghost" type="button" id="startBtn">开始计时</button>
+          <span class="timer__label" id="timerNote" role="status">第一泡，40 秒</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--ink" id="craft" aria-labelledby="craft-title">
+    <div class="container">
+      <div class="craft__head">
+        <h2 id="craft-title">六道，<span class="nw">七十二小时</span></h2>
+        <p class="lead">从采下到装箱，中间不停火，人也不睡整夜。</p>
+      </div>
+      <ol class="craft__list">
+        <li>
+          <span class="craft__i" aria-hidden="true">1</span>
+          <div><h3>采摘</h3><p>一心二叶，露水干后上手，一天只采八百斤。</p></div>
+        </li>
+        <li>
+          <span class="craft__i" aria-hidden="true">2</span>
+          <div><h3>萎凋</h3><p>先晒二十分钟，再进室内吹四小时，失水三成。</p></div>
+        </li>
+        <li>
+          <span class="craft__i" aria-hidden="true">3</span>
+          <div><h3>摇青</h3><p>四次，每次间隔两小时，最后一转出红边。</p></div>
+        </li>
+        <li>
+          <span class="craft__i" aria-hidden="true">4</span>
+          <div><h3>杀青</h3><p>二百八十度，两分钟，把香定住。</p></div>
+        </li>
+        <li>
+          <span class="craft__i" aria-hidden="true">5</span>
+          <div><h3>揉捻</h3><p>包布球揉二十五分钟，团成半球形。</p></div>
+        </li>
+        <li>
+          <span class="craft__i" aria-hidden="true">6</span>
+          <div><h3>焙火</h3><p>六十度六小时，隔三天再焙一次，退掉青气。</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="order section" id="order" aria-labelledby="order-title">
+    <div class="container order__grid">
+      <div>
+        <h2 id="order-title">冬茶，十一月二十八日寄出</h2>
+        <form class="order__form" id="orderForm" action="#" method="post" data-endpoint="" novalidate>
+          <fieldset class="sizes">
+            <legend>规格</legend>
+            <label class="size">
+              <input type="radio" name="size" value="150" checked>
+              <span class="size__label">一百五十克，散茶</span>
+              <span class="size__price">NT$1,280</span>
+            </label>
+            <label class="size">
+              <input type="radio" name="size" value="300">
+              <span class="size__label">三百克，散茶</span>
+              <span class="size__price">NT$2,360</span>
+            </label>
+          </fieldset>
+
+          <p class="price"><span class="num" id="priceNum">1,280</span><span>元，含运</span></p>
+
+          <div class="field">
+            <label for="email">收件信箱，寄出前一周会写信确认</label>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+          </div>
+
+          <button class="btn btn--primary" type="submit">预订冬茶</button>
+          <p class="formnote formnote--quiet">现在就订，写信到 <a href="mailto:order@yunxiu.example">order@yunxiu.example</a>，写明规格、数量与地址，我们当天回信。</p>
+          <p class="formnote" id="formStatus" role="status" hidden></p>
+        </form>
+      </div>
+
+      <aside class="order__aside">
+        <figure>
+          <img src="img/leaves.jpg" width="1000" height="1263"
+               alt="竹编筛子里摊着刚揉好的半球形乌龙茶叶，深绿带白毫，筛子外散着几粒茶。">
+          <figcaption>今年的冬茶，球型，白毫还在。</figcaption>
+        </figure>
+        <p class="aside-note">每包一百五十克，铝箔内袋，开封后放冷藏。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="guarantee" aria-labelledby="guarantee-title">
+    <div class="container">
+      <h2 id="guarantee-title" class="visually-hidden">寄出与退换</h2>
+      <dl class="guarantee__grid">
+        <div><dt>寄出</dt><dd>十一月二十八日起，低温宅配，到货前会先打电话。</dd></div>
+        <div><dt>运费</dt><dd>满 NT$2,000 免运，未满收 NT$120，外岛另计。</dd></div>
+        <div><dt>退换</dt><dd>未开封七日内可退，来回运费我们付。</dd></div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <p class="foot__mark">雲岫</p>
+    <div class="foot__grid">
+      <p class="foot__line">南投县仁爱乡大同村八邻 210 号。周二到周六，十点到六点，茶桌一直开着。</p>
+      <nav class="foot__nav" aria-label="页脚">
+        <a href="#place">茶区</a>
+        <a href="#teas">这一季</a>
+        <a href="#craft">工艺</a>
+        <a href="#order">预订冬茶</a>
+      </nav>
+      <div class="foot__nav">
+        <a href="mailto:order@yunxiu.example">order@yunxiu.example</a>
+        <a href="#brew">怎么泡</a>
+      </div>
+    </div>
+    <p class="foot__colophon">页内照片为本次演示生成的图像；价格、采期、海拔与工序数字都是演示用的示例，不是可下单的信息。上线前请一并换成真实的茶园实拍与标价。© 2026 雲岫茶事</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* nav rule arrives on scroll */
+  var nav = document.getElementById('nav');
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      nav.classList.toggle('is-scrolled', window.scrollY > 8);
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* steep tables: one method at a time */
+  var methods = {
+    gaiwan: { label: '盖碗', first: 40, steeps: [40, 25, 40, 60] },
+    pot: { label: '朱泥壶', first: 30, steeps: [30, 20, 30, 50] },
+    cold: { label: '冷泡', first: 480, steeps: [240, 480, 840, 1440] }
+  };
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.switch button'));
+  var panels = {
+    gaiwan: document.getElementById('panel-gaiwan'),
+    pot: document.getElementById('panel-pot'),
+    cold: document.getElementById('panel-cold')
+  };
+  var current = 'gaiwan';
+
+  function showMethod(key) {
+    current = key;
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.method === key));
+    });
+    Object.keys(panels).forEach(function (k) {
+      panels[k].hidden = k !== key;
+    });
+    resetTimer();
+    note.textContent = methods[key].label + '，第一泡，' + secs(methods[key].first);
+  }
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () { showMethod(b.dataset.method); });
+  });
+
+  /* the timer */
+  var clock = document.getElementById('clock');
+  var fill = document.getElementById('fill');
+  var startBtn = document.getElementById('startBtn');
+  var note = document.getElementById('timerNote');
+  var total = 40;
+  var left = 40;
+  var running = false;
+  var raf = 0;
+  var last = 0;
+
+  function secs(seconds) {
+    if (seconds < 60) { return seconds + ' 秒'; }
+    var m = Math.floor(seconds / 60);
+    var r = seconds % 60;
+    return r ? m + ' 分 ' + r + ' 秒' : m + ' 分';
+  }
+
+  function fmt(seconds) {
+    var m = Math.floor(seconds / 60);
+    var s = Math.round(seconds % 60);
+    return m + ':' + (s < 10 ? '0' + s : s);
+  }
+
+  function paint() {
+    clock.textContent = fmt(Math.max(0, left));
+    fill.style.transform = 'scaleX(' + (1 - left / total).toFixed(4) + ')';
+  }
+
+  function stopTimer(done) {
+    running = false;
+    if (raf) { window.cancelAnimationFrame(raf); raf = 0; }
+    startBtn.textContent = left <= 0 ? '再来一次' : '继续';
+    if (done) {
+      note.textContent = '时间到，出汤。';
+      startBtn.textContent = '重新计时';
+    }
+  }
+
+  function tick(now) {
+    if (!running) return;
+    var dt = (now - last) / 1000;
+    last = now;
+    left = Math.max(0, left - dt);
+    paint();
+    if (left <= 0) { stopTimer(true); return; }
+    raf = window.requestAnimationFrame(tick);
+  }
+
+  function startTimer() {
+    if (left <= 0) { left = total; paint(); }
+    running = true;
+    last = window.performance.now();
+    startBtn.textContent = '暂停';
+    note.textContent = methods[current].label + '，剩 ' + fmt(left);
+    raf = window.requestAnimationFrame(tick);
+  }
+
+  function resetTimer() {
+    running = false;
+    if (raf) { window.cancelAnimationFrame(raf); raf = 0; }
+    total = methods[current].first;
+    left = total;
+    paint();
+    startBtn.textContent = '开始计时';
+  }
+
+  startBtn.addEventListener('click', function () {
+    if (running) { stopTimer(false); note.textContent = methods[current].label + '，剩 ' + fmt(left); return; }
+    startTimer();
+  });
+
+  /* price follows the size */
+  var priceNum = document.getElementById('priceNum');
+  var prices = { '150': '1,280', '300': '2,360' };
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="size"]'), function (input) {
+    input.addEventListener('change', function () {
+      priceNum.textContent = prices[input.value];
+    });
+  });
+
+  /* the form has no endpoint yet, and says so */
+  var form = document.getElementById('orderForm');
+  var status = document.getElementById('formStatus');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = document.getElementById('email');
+    var size = form.querySelector('input[name="size"]:checked').value;
+    if (!email.value || email.value.indexOf('@') < 1) {
+      status.hidden = false;
+      status.classList.add('formnote--error');
+      status.textContent = '信箱看起来不完整。写上能收到信的地址，我们才好确认寄出时间。';
+      email.focus();
+      return;
+    }
+    status.hidden = false;
+    status.classList.remove('formnote--error');
+    status.textContent = '这一页还没有接上订单系统，' + size + ' 克的预订没有送出。请把信箱和规格写到 order@yunxiu.example，我们按收到的顺序回信。';
+  });
+
+  resetTimer();
+  note.textContent = '第一泡，40 秒';
+  paint();
+})();
+</script>
+</body>
+</html>

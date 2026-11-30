@@ -1,0 +1,6 @@
+.hallmark/
+img/_source/
+run-log.mjs
+check-*.png
+*.log
+releases/
